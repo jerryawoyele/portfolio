@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38" width="38" height="38">
+  <title>JA</title>
+  <rect width="38" height="38" rx="11" fill="#3159d9"/>
+  <g fill="#fff" stroke="#fff" stroke-width="26.6667" stroke-linejoin="round" transform="translate(19 19) scale(0.00750000 -0.00750000) translate(-1116.0000 -705.0000)">
+    <path transform="translate(0.0000 0)" d="M428 -30Q263 -30 153.5 56.0Q44 142 0 288L238 345Q249 284 302.0 240.0Q355 196 419 196Q461 196 508.0 218.5Q555 241 578 291Q592 323 594.5 367.5Q597 412 597 471V1440H841V471Q841 404 840.5 353.5Q840 303 830.5 258.5Q821 214 793 167Q734 65 639.0 17.5Q544 -30 428 -30Z"/>
+    <path transform="translate(931.0000 0)" d="M40 0 494 1440H847L1301 0H1053L641 1292H695L288 0ZM293 312V537H1049V312Z"/>
+  </g>
+</svg>
